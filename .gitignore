@@ -1,0 +1,22 @@
+# Local environment and secrets
+credentials.json
+*.json
+*.pt
+*.onnx
+*.pkl
+*.db
+*.sqlite
+*.zip
+*.rar
+*.bak
+*.tmp
+
+# Large/generated outputs
+runs/
+attendance/data/
+models/**/saved_models/
+__pycache__/
+*.pyc
+
+# Local notebooks and scratch
+*.ipynb_checkpoints/
